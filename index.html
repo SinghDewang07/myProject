@@ -1,66 +1,172 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-    <!-- <style>
-        #one{
-            color: red;
-        }
-
-        #two{
-            font-size: 24px;
-            color: teal;
-        }
-    </style> -->
-    
+    <title>Myapp</title>
 </head>
+
 <body>
+    <h1>Welcome To The Kitchen</h1>
 
-    <!-- These are the Called the Heading ranging between 1 to 6 -->
-    <h1>Heading 1</h1>
-    <h2>heading 2</h2>
-    <h3>Heading 3</h3>
-    <h4>Heading 4</h4>
-    <h5>Heading 5</h5>
-    <h6>Heading 6</h6>
+    <label for="">Enter your Nam</label>
+    <br>
+    <input type="text" placeholder="Enter Name">
+    <br>
+    <br>
 
-    <!-- This is called paragraph tag -->
-    <p>Lorem ipsum dolor sit amet consectetur <br>adipisicing elit.</p>
+    <label for="">Enter your Mobile Number</label>
+    <br>
+    <input type="number" placeholder="Enter Number">
+    <br><br>
+    <button type="button">Submit</button>
 
-
-    <!-- These are called the image tag -->
-    <img src="data:image/png;base64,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" alt="Image">
-
-
-    <!-- These are called the hyperlinks pronouns a anchor tag -->
-    <!-- HTTPS is used to Hypertext transfer Protocol Secure -->
-    <a href="https://www.facebook.com">Facebook</a>
+    <input type="image" src="/SKIN_TIGHTENING.png" alt="">Upload your Image
+    <input type="search">
+    <input type="date" name="" id="">
+    <input type="url" name="" id="">
 
 
-    <!-- Div is containter box which does not have it's own height and i ajust it's height according to the child element -->
+    <h2>Instruction</h2>
+    <ul>
+        <li>1. Make sure u r 20 age Plus</li>
+        <li>2. Make sure your are Hungry</li>
+        <li>3. Make sure you wanna be you</li>
+    </ul>
 
-
-
-    <!-- id and class -->
-    <!-- Never repeat the id name -->
-    <!-- class can't be repeat  -->
-    <p id = "one">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ex, mollitia.</p>
-    <p id = "two">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Consequatur quam, sequi ex iste officiis aut.</p>
+    <input type="checkbox" name="" id="">Terms & Conditions
+    <button type="button">Submit</button>
 
 
 
-    <div class="grid">
-        <div class="box"></div>
-        <div class="box"></div>
-        <div class="box"></div>
-        <div class="box"></div>
-        <div class="box"></div>
-        <div class="box"></div>
-    </div>
+    <h3>Let's See the Recipe of Maggi
+    </h3>
+
+
+    <table>
+        <thead>
+            <td>01</td>
+            <td>2</td>
+            <td>3</td>
+            <td>4</td>
+        </thead>
+
+
+        <tr>
+            <td>Paani</td>
+            <td>Maggi</td>
+            <td>MIX</td>
+            <td>Eat</td>
+        </tr>
+
+
+
+    </table>
+
+
+
+    <p>2 <sup>2</sup></p>
+    <p>
+        H +0 <sub>2</sub>
+        = H <sub>2</sub>
+        0
+    </p>
+
+    <label for="">Are u 18 plus</label>
+    <input type="radio" name="age" id="">Yes
+    <input type="radio" name="age" id="">
+
+
+
+    <p style="background-color: red; ">Hello this paragraph</p>
+    <span style="background-color: yellow; height: 100px; display: inline-block;">Hello this is span tag</span>
+
+
+
+    <table border=".1">
+        <thead>
+            <th>S.NO</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Mobile No</th>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td colspan="3" style="text-align: center; background-color: blue; color: white;">Ram</td>
+
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Ram</td>
+                <td rowspan="2">234</td>
+                <td>768247</td>
+            </tr>
+
+
+            <tr>
+                <td>1</td>
+                <td>Ram</td>
+                <td>234</td>
+                <td>768247</td>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Ram</td>
+                <td>234</td>
+                <td rowspan="2">768247</td>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Ram</td>
+                <td>234</td>
+
+            </tr>
+        </tbody>
+
+
+
+    </table>
+
+
+
+
+    <table border="1">
+        <thead>
+            <th>Colum 1</th>
+            <th>Colum 2</th>
+            <th>Colum 3</th>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td rowspan="2">Row 1 Cell 1</td>
+
+                <td>Row 1 cell 2</td>
+                <td>Row 1 cell 3</td>
+            </tr>
+
+            <tr>
+                <td>Row 2 cell 2</td>
+                <td>Row 2 cell 3</td>
+            </tr>
+
+            <tr>
+                <td colspan="3">Row 3 Cell 1</td>
+
+            </tr>
+        </tbody>
+
+    </table>
 
 
 </body>
+
+
+
 </html>

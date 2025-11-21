@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+    <form>
+
+        <label for="username">Enter Name</label><br>
+        <input type="text" id="username" placeholder="Enter Name" name="username">
+        <br><br>
+        <label for="useremail">Enter Name</label><br>
+        <input type="email" id="username" placeholder="Enter Name">
+        <br><br>
+        <label for="userphone">Enter Phone Number</label><br>
+        <input type="text" id="userphone" placeholder="Enter Phone Number" maxlength="10"
+            oninput="this.value = this.value.replace(/[^0-9]/g, '')" />
+
+
+        <br><br>
+        <label for="useremail">Enter Name</label><br>
+        <input type="email" id="username" placeholder="Enter Name">
+
+
+        <br><br>
+        <label for="slectOccupation">Selet our Type</label>
+        <select name="ocupation" id="slectOccupation">
+            <option value="Student">Student</option>
+            <option value="Working">Working</option>
+            <option value="Unemplyed">Unemplyed</option>
+        </select>
+
+
+        <br>
+        <br>
+
+
+        <fieldset>
+            <legend>Topic of Interest</legend>
+
+            <input type="checkbox" name="InterestHTML" id="InterestHTML">
+            <label for="InterestHTML">HTML</label>
+
+            <input type="checkbox" name="InterestCSS" id="InterestCSS">
+            <label for="InterestCSS">CSS</label>
+
+            <input type="checkbox" name="InterestJS" id="InterestJS">
+            <label for="InterestJS">JS</label>
+
+        </fieldset>
+
+
+        <br>
+        <br>
+
+        <label for="textarea1">Enter your short Message</label><br>
+        <textarea name="textarea1" id="textarea1" placeholder="Enter your Messaage"></textarea>
+
+    </form>
+
+</body>
+
+</html>
